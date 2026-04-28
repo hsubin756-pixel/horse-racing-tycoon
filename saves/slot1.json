@@ -1,0 +1,160 @@
+{
+  "version": "1.0",
+  "saved_at": "2026-04-28 19:56",
+  "slot": 1,
+  "horse": {
+    "name": "블라인드 앨리",
+    "age": 2,
+    "temperament": "brave",
+    "speed": 26.5,
+    "stamina": 26.4,
+    "acceleration": 21.0,
+    "guts": 0.741,
+    "fitness": 75.0,
+    "fatigue": 0.0,
+    "mental_state": 91.0,
+    "race_count": 0,
+    "win_count": 0,
+    "earnings": 0,
+    "grade_wins": {},
+    "pedigree": {
+      "sire_name": "Duramente",
+      "dam_name": "Air Groove",
+      "surface_aptitude": {
+        "turf": 0.87,
+        "dirt": 0.48
+      },
+      "distance_aptitude": {
+        "sprint": 0.58,
+        "mile": 0.75,
+        "intermediate": 0.9,
+        "long": 0.78
+      },
+      "potential_ceiling": 0.71,
+      "sire_g1_wins": 4
+    },
+    "conformation": {
+      "height": 162.0,
+      "weight": 457.9,
+      "stride_length": 0.74,
+      "muscle_quality": 0.85,
+      "bone_density": 0.72
+    },
+    "special_skills": [],
+    "jockey_affinity": {},
+    "temp_train_mult": 1.05,
+    "temp_fatigue_mult": 0.95,
+    "temp_guts_bonus": 0.05
+  },
+  "owner": {
+    "owner_id": "p1",
+    "name": "빙아이스",
+    "stable_name": "빙아이스",
+    "budget": 5000,
+    "fame": 0,
+    "seasons_played": 0
+  },
+  "trainer": {
+    "staff_id": "tr_타케다 _533",
+    "name": "타케다 야스히로",
+    "weekly_salary": 82,
+    "reputation": 0.8,
+    "true_skill": 0.75,
+    "tier": "A",
+    "specialty_surface": "turf",
+    "specialty_distance": "intermediate",
+    "conditioning_bonus": 0.8,
+    "eye_for_talent": 0.85,
+    "description": "【A급】훈련효율 15/20 | 컨디션관리 16/20 | 특기: 잔디/중거리"
+  },
+  "groom": {
+    "staff_id": "gr_2",
+    "name": "와타나베 켄",
+    "weekly_salary": 38,
+    "reputation": 0.6,
+    "temperament_affinity": [
+      "brave",
+      "hot"
+    ]
+  },
+  "jockeys": [
+    {
+      "staff_id": "j_이시이 _427",
+      "name": "이시이 소우타",
+      "weekly_salary": 21,
+      "reputation": 0.31,
+      "jockey_type": "pusher",
+      "tier": "rookie",
+      "preferred_pace": "mid",
+      "gate_skill": 0.3,
+      "pace_reading": 0.3,
+      "control_skill": 0.2,
+      "drive_power": 0.3,
+      "whip_timing": 0.35,
+      "patience": 0.3,
+      "positioning": 0.3,
+      "big_race_skill": 0.4,
+      "win_rate": 0.0,
+      "is_rookie": true,
+      "description": "【rookie급】강완형 — 한계 돌파 스퍼트 | 관서(関西) 소속 | 신인 핵심 스탯: 채찍 타이밍 7/20"
+    }
+  ],
+  "current_season": 1,
+  "current_week": 1,
+  "g1_wins": 0,
+  "triple_crown": false,
+  "classic_wins": {
+    "satsuki": false,
+    "derby": false,
+    "kikka": false
+  },
+  "season_races": 0,
+  "season_wins": 0,
+  "season_prize": 0,
+  "stable_horses": [
+    {
+      "name": "블라인드 앨리",
+      "age": 2,
+      "temperament": "brave",
+      "speed": 26.5,
+      "stamina": 26.4,
+      "acceleration": 21.0,
+      "guts": 0.741,
+      "fitness": 75.0,
+      "fatigue": 0.0,
+      "mental_state": 91.0,
+      "race_count": 0,
+      "win_count": 0,
+      "earnings": 0,
+      "grade_wins": {},
+      "pedigree": {
+        "sire_name": "Duramente",
+        "dam_name": "Air Groove",
+        "surface_aptitude": {
+          "turf": 0.87,
+          "dirt": 0.48
+        },
+        "distance_aptitude": {
+          "sprint": 0.58,
+          "mile": 0.75,
+          "intermediate": 0.9,
+          "long": 0.78
+        },
+        "potential_ceiling": 0.71,
+        "sire_g1_wins": 4
+      },
+      "conformation": {
+        "height": 162.0,
+        "weight": 457.9,
+        "stride_length": 0.74,
+        "muscle_quality": 0.85,
+        "bone_density": 0.72
+      },
+      "special_skills": [],
+      "jockey_affinity": {},
+      "temp_train_mult": 1.05,
+      "temp_fatigue_mult": 0.95,
+      "temp_guts_bonus": 0.05
+    }
+  ]
+}
